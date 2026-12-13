@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — A Fisher's Ledger</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b1d2e;height:100%;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+  #wrap{display:flex;align-items:center;justify-content:center;height:100vh;background:radial-gradient(ellipse at 50% 30%,#173a52 0%,#0b1d2e 70%)}
+  canvas{display:block;width:min(100vw,266.66vh);aspect-ratio:1280/480;box-shadow:0 18px 60px rgba(0,0,0,.55);border-radius:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="480" aria-label="Lantern Tide fishing game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
